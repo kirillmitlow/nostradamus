@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pandas
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+scikit-learn
+openpyxl
+python-multipart
